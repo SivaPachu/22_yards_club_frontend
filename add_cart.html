@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22 Yards Club - Add to Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-baseball-bat-ball"></i>
+            <span>22 Yards <b>Club</b></span>
+        </a>
+        <button id="add-cart-menu" type="button" aria-label="Open navigation menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#sale__section">Sale</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="add_cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span id="add-cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <aside id="add-cart-sidenav" aria-label="Mobile navigation">
+        <button id="close-add-cart-menu" type="button" aria-label="Close navigation menu">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#sale__section">Sale</a>
+        <a href="contact.html">Contact</a>
+        <a href="add_cart.html">Shopping Cart</a>
+    </aside>
+
+    <main class="add-cart-page">
+        <section class="add-cart-products" aria-label="Featured products">
+            <p class="section__label">QUICK SHOP</p>
+            <div id="add-cart-product-list" class="add-cart-product-list"></div>
+        </section>
+        <section class="add-cart-summary" aria-labelledby="cart-title">
+            <h2 id="cart-title">Shopping Cart <span id="add-cart-count-label">(0)</span></h2>
+            <div id="add-cart-items"></div>
+            <p class="add-cart-empty" id="add-cart-empty">Your cart is empty.</p>
+            <div class="add-cart-total">Total: ₹<span id="add-cart-total">0</span></div>
+            <button id="add-cart-checkout" class="button" type="button">Proceed to Checkout</button>
+        </section>
+    </main>
+
+    <script src="add_cart.js"></script>
+</body>
+
+</html>
