@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>22 Yards Club - Cart</title>
+    <link rel="icon" type="image/png" href="images/logos/cart-arrow-down-solid.png">
+
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-baseball-bat-ball"></i>
+            <span>22 Yards <b>Club</b></span>
+        </a>
+
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" aria-label="Open navigation menu">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#sale__section">Sale</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section id="sidenav">
+        <div class="close__btn__container">
+            <button id="closenav" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#sale__section">Sale</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+        </ul>
+    </section>
+
+
+    <section class="cart-section">
+
+        <h1>Shopping Cart</h1>
+
+        <div id="cart-container"></div>
+
+        <div class="cart-total">
+            <h2>Total: ₹<span id="cart-total">0</span></h2>
+
+            <button id="checkout-btn">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </section>
+
+
+    <script src="cart.js"></script>
+
+</body>
+
+</html>
